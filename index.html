@@ -29,16 +29,17 @@ footer{text-align:center;color:var(--soft);font-size:14px;margin-top:44px}
   <footer id="year"></footer>
 </main>
 <script>
-/* Edit this list to match your sites.
-   href: the folder or full address of each site, e.g. "kitaplar/" or "https://username.github.io/kitapligim/" */
+/* Edit this list to match your folders. "href" is the folder of each site.
+   For the three folders hidden in the screenshot, the page tries the names in "alt" too
+   and links to the first one that exists. */
 const COLLECTIONS=[
-  {name:'Kitaplığım',  desc:'Books I have read',              icon:'📚', color:'#8C2F39', href:'kitaplar/'},
-  {name:'Şiirlerim',   desc:'Poems and poets',                icon:'🪶', color:'#2D4A7A', href:'siirler/'},
-  {name:'Alıntılarım', desc:'Quotes worth keeping',           icon:'❝',  color:'#B5552B', href:'alintilar/'},
-  {name:'Filmlerim',   desc:'Films and series',               icon:'🎬', color:'#C9961F', href:'filmler/'},
-  {name:'Notlarım',    desc:'My notes',                       icon:'📝', color:'#2E6B5E', href:'notlar/'},
-  {name:'Formula Library', desc:'Equations and Nobel prizes', icon:'∑', color:'#4B5FA6', href:'formuller/'},
-  {name:'Summer Olympics', desc:'Games, athletes and records', icon:'🏅', color:'#0081C8', href:'olimpiyatlar/'},
+  {name:'Kitaplığım',  desc:'Books I have read',        icon:'📚', color:'#8C2F39', href:'books/',     alt:['book/','kitaplar/']},
+  {name:'Şiirlerim',   desc:'Poems and poets',          icon:'🪶', color:'#2D4A7A', href:'poems/'},
+  {name:'Alıntılarım', desc:'Quotes worth keeping',     icon:'❝',  color:'#B5552B', href:'quotes/'},
+  {name:'Filmlerim',   desc:'Films and series',         icon:'🎬', color:'#C9961F', href:'movies/',    alt:['movie/','films/','filmler/']},
+  {name:'Notlarım',    desc:'My notes',                 icon:'📝', color:'#2E6B5E', href:'notes/'},
+  {name:'Formula Library', desc:'Equations and Nobel prizes', icon:'∑', color:'#4B5FA6', href:'equations/', alt:['equation/','formulas/','formula/','formuller/']},
+  {name:'Summer Olympics', desc:'Games, athletes and records', icon:'🏅', color:'#0081C8', href:'olympics/'},
 ];
 const grid=document.getElementById('grid');
 for(const c of COLLECTIONS){
@@ -46,6 +47,9 @@ for(const c of COLLECTIONS){
   const ic=document.createElement('span');ic.className='ic';ic.setAttribute('aria-hidden','true');ic.textContent=c.icon;
   const t=document.createElement('span'),b=document.createElement('b'),s=document.createElement('small');
   b.textContent=c.name;s.textContent=c.desc;t.append(b,s);a.append(ic,t);grid.append(a);
+  if(c.alt&&location.protocol.startsWith('http'))(async()=>{
+    for(const h of [c.href,...c.alt]){try{const r=await fetch(h,{method:'HEAD',cache:'no-store'});if(r.ok){a.href=h;return}}catch{}}
+  })();
 }
 document.getElementById('year').textContent=`${COLLECTIONS.length} collections · ${new Date().getFullYear()}`;
 </script>
