@@ -947,7 +947,9 @@ const surname=p=>toks(p.name).filter(x=>!['jr','sr','ii','iii'].includes(x)).at(
 const sortKey=p=>{const w=p.name.trim().split(/\s+/);return(w.at(-1)||'')+' '+p.name};
 const first=p=>Math.min(...p.nobel.map(n=>+n.year||9999),9999);
 /* a record or constant belongs to a scientist if its name holds the surname, or its text the full name */
-const about=(p,r)=>{const n=surname(p);return(n.length>1&&toks(r.name).includes(n))||(toks(p.name).length>1&&r._s.includes(norm(p.name).trim()))};
+/* whole words only, so “Wolfgang Paul” does not match the text “Wolfgang Pauli” */
+const sciWordsOf=new WeakMap(),sciWords=r=>{let w=sciWordsOf.get(r);if(w===undefined||w.s!==r._s){w={s:r._s,t:' '+toks(r._s||'').join(' ')+' '};sciWordsOf.set(r,w)}return w.t};
+const about=(p,r)=>{const n=surname(p),t=toks(p.name);return(n.length>1&&toks(r.name).includes(n))||(t.length>1&&sciWords(r).includes(' '+t.join(' ')+' '))};
 const face=(p,tag='div')=>{const w=p.name.trim().split(/\s+/).filter(Boolean),ini=()=>((w[0]?.[0]||'')+(w.length>1?w.at(-1)[0]:'')).toUpperCase();
   const d=el(tag,{className:'ph'});if(p.photo){const i=el('img',{src:imgSrc(p.photo),alt:p.name,loading:'lazy'});i.onerror=()=>d.textContent=ini();d.append(i)}else d.textContent=ini();return d};
 function backTo(id){const r=recs.find(x=>x.id===id),p=r?null:scis.find(x=>x.id===id);if(!r&&!p)return null;
