@@ -1,0 +1,27 @@
+{
+ "app": "siirlerim",
+ "version": 1,
+ "exported": "2026-12-24T13:19:08.936Z",
+ "poets": [
+  {
+   "id": "p-k62aqvhb7heu",
+   "name": "Tevfik Fikret",
+   "born": 1867,
+   "died": 1915,
+   "country": "Türkiye",
+   "language": "Türkçe",
+   "about": ""
+  }
+ ],
+ "poems": [
+  {
+   "id": "s-q8ilw5g37xuo",
+   "title": "Haluk'un Amentüsü",
+   "poet": "p-k62aqvhb7heu",
+   "text": "Bir kudret-i külliye var ulvî ve münezzeh,\nKudsî ve muallâ, ona vicdanla inandım.\n\nToprak vatanım, nev'-i beşer milletim...İnsân\nİnsân olur ancak bunu iz'ânla, inandım.\n\nŞeytan da biziz, cin de, ne şeytan ne melek var;\nDünyâ dönecek cennete insânla, inandım.\n\nFıtratta tekâmül ezelîdir; bu kemâle\nTevrat ile, İncil ile, Kur'ân'la inandım.\n\nEbnâ-yi beşer birbirinin kardeşi... Hülya!\nOlsun, ben o hülyaya da bin canla inandım.\n\nİnsân eti yenmez; bu teselliye içimden\n— Bir ân için ecdadımı nisyânla — inandım.\n\nKan şiddeti, şiddet kanı besler; bu muâdât\nKan âteşidir, sönmeyecek kanla, inandım.\n\nElbet şu mezar ömrünü bir hasr-i ziyâ-hiz\nTa'kîb edecektir, buna imânla inandım.\n\nAklın, o büyük sâhirin i'câzı önünde\nBâtıl geçecek yerlere hüsranla, inandım.\n\nZulmet sönecek, parlayacak hakk-ı dırahsân\nBirdenbire bir tâbis-i burkanla, inandım.\n\nKollar ve boyunlar çözülüp bağlanacak hep\nYumruklar o zincîr-i hurûsânla, inandım.\n\nBir gün yapacak fen şu siyah toprağı altın,\nHer şey olacak kudret-i irfanla... inandım.",
+   "year": 1911,
+   "notes": "",
+   "added": 1798118318112
+  }
+ ]
+}
