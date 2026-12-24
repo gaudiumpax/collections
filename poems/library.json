@@ -1,7 +1,7 @@
 {
  "app": "siirlerim",
  "version": 1,
- "exported": "2026-12-24T13:28:12.947Z",
+ "exported": "2026-12-24T22:25:40.871Z",
  "poets": [
   {
    "id": "p-i55tb0cdi0fc",
@@ -20,6 +20,15 @@
    "country": "Türkiye",
    "language": "Türkçe",
    "about": "Servet-i Fünûn"
+  },
+  {
+   "id": "p-jk07l4o2fnhw",
+   "name": "Yahya Kemal Beyatlı",
+   "born": 1884,
+   "died": 1958,
+   "country": "Türkiye",
+   "language": "Türkçe",
+   "about": "Dört Aruzcu"
   }
  ],
  "poems": [
@@ -40,6 +49,15 @@
    "year": 1926,
    "notes": "",
    "added": 1798118836376
+  },
+  {
+   "id": "s-h9oqal3jfp07",
+   "title": "Rindlerin Ölümü",
+   "poet": "p-jk07l4o2fnhw",
+   "text": "Hâfız'ın kabri olan bahçede bir gül varmış;\nYeniden her gün açarmış kanayan rengiyle.\nGece, bülbül ağaran vakte kadar ağlarmış\nEski Şîrâz'ı hayal ettiren ahengiyle.\n\nÖlüm âsûde bahâr ülkesidir bir rinde;\nGönlü her yerde buhurdan gibi yıllarca tüter.\nVe serin serviler altında kalan kabrinde\nHer seher bir gül açar; her gece bir bülbül öter.",
+   "year": null,
+   "notes": "",
+   "added": 1798150592599
   }
  ]
 }
