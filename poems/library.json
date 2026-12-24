@@ -1,8 +1,17 @@
 {
  "app": "siirlerim",
  "version": 1,
- "exported": "2026-12-24T13:19:08.936Z",
+ "exported": "2026-12-24T13:28:12.947Z",
  "poets": [
+  {
+   "id": "p-i55tb0cdi0fc",
+   "name": "Ahmet Haşim",
+   "born": 1887,
+   "died": 1933,
+   "country": "Türkiye",
+   "language": "Türkçe",
+   "about": "Fecr-i Ati"
+  },
   {
    "id": "p-k62aqvhb7heu",
    "name": "Tevfik Fikret",
@@ -10,7 +19,7 @@
    "died": 1915,
    "country": "Türkiye",
    "language": "Türkçe",
-   "about": ""
+   "about": "Servet-i Fünûn"
   }
  ],
  "poems": [
@@ -22,6 +31,15 @@
    "year": 1911,
    "notes": "",
    "added": 1798118318112
+  },
+  {
+   "id": "s-g1knk1kzj1qw",
+   "title": "Merdiven",
+   "poet": "p-i55tb0cdi0fc",
+   "text": "Ağır, ağır çıkacaksın bu merdivenlerden,\nEteklerinde güneş rengi bir yığın yaprak,\nVe bir zaman bakacaksın semâya ağlayarak...\n\nSular sarardı... yüzün perde perde solmakta,\nKızıl havâları seyret ki akşam olmakta...\n\nEğilmiş arza, kanar, muttasıl kanar güller;\nDurur alev gibi dallarda kanlı bülbüller,\nSular mı yandı? Neden tunca benziyor mermer?\n\nBu bir lisân-ı hafîdir ki ruha dolmakta,\nKızıl havâları seyret ki akşam olmakta...",
+   "year": 1926,
+   "notes": "",
+   "added": 1798118836376
   }
  ]
 }
